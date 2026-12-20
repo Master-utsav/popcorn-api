@@ -35,14 +35,14 @@ jobs:
           envs: DOCKERHUB_USERNAME
           script: |
             docker pull $DOCKERHUB_USERNAME/popcorn-api:latest
+
+            # Stop and remove existing PM2 process & container
+            pm2 delete popcorn-api || true
             docker stop popcorn-api || true
             docker rm popcorn-api || true
-            
-            docker run -d \
-              --name popcorn-api \
-              --restart unless-stopped \
-              -p 8080:8080 \
-              -v "$HOME/secrets/popcorn/application.properties:/app/config/application.properties:ro" \
-              $DOCKERHUB_USERNAME/popcorn-api:latest
-            
+
+            # Run container in foreground so PM2 manages its lifecycle and logs
+            pm2 start "docker run --rm --name popcorn-api -p 8080:8080 -v $HOME/secrets/popcorn/application.properties:/app/config/application.properties:ro $DOCKERHUB_USERNAME/popcorn-api:latest" --name popcorn-api
+
+            pm2 save
             docker image prune -f
