@@ -1,0 +1,66 @@
+[
+  {
+    "movieName": "Midnight Projection",
+    "title": "A Restoration in 35mm",
+    "description": "A lone projectionist in an aging single-screen theatre discovers an unlabeled reel that mirrors the lives of his regulars.",
+    "genre": [
+      "DRAMA",
+      "THRILLER"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80",
+    "releasedDate": "2026-03-14",
+    "rating": 8.9,
+    "createdBy": 1
+  },
+  {
+    "movieName": "Neon Monsoon",
+    "title": "Echoes After Rain",
+    "description": "Two sound designers roam Mumbai during a week-long downpour, recording the city's hidden rhythms for a film that may never be finished.",
+    "genre": [
+      "SCI_FI",
+      "DRAMA"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80",
+    "releasedDate": "2025-11-21",
+    "rating": 8.6,
+    "createdBy": 1
+  },
+  {
+    "movieName": "The Last Matinee",
+    "title": "Curtain Call",
+    "description": "Over one nostalgic Sunday afternoon, three generations of a family gather to watch their grandfather's forgotten debut feature.",
+    "genre": [
+      "COMEDY",
+      "DRAMA"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80",
+    "releasedDate": "2026-01-09",
+    "rating": 8.4,
+    "createdBy": 1
+  },
+  {
+    "movieName": "Glass Horizon",
+    "title": "Beyond the Lens",
+    "description": "An archival documentary following indie cinematographers pushing custom anamorphic lenses to their optical limits.",
+    "genre": [
+      "DOCUMENTARY"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=80",
+    "releasedDate": "2025-08-30",
+    "rating": 9.1,
+    "createdBy": 1
+  },
+  {
+    "movieName": "Velvet Signal",
+    "title": "Frequency Zero",
+    "description": "A late-night radio host starts receiving call-ins from a caller claiming to be broadcasting from a movie set that burned down in 1974.",
+    "genre": [
+      "HORROR",
+      "THRILLER"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80",
+    "releasedDate": "2026-06-18",
+    "rating": 8.7,
+    "createdBy": 1
+  }
+]
